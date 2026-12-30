@@ -1,0 +1,17 @@
+METRO ROUTE PLANNER - TEST PLAN EXECUTION REPORT
+================================================================
+[PASS] TC01: Startup load (18 stations, 23 connections)
+[PASS] TC02: Display Metro Network (Option 1)
+[PASS] TC03: Case-insensitive HashTable lookup
+[PASS] TC04: Dijkstra (3.90 km) vs BFS (1 hop, 6.20 km)
+[PASS] TC05: Same source and destination
+[PASS] TC06: Full reachability check via DFS (18/18)
+[PASS] TC07: Close connection & DFS reports unreachable station
+[PASS] TC08: Unreachable route handling (Dijkstra + BFS)
+[PASS] TC09: Dynamic scaling past initial capacity (43 stations)
+[PASS] TC10: Add station, connect, restore reachability, reroute
+[PASS] TC12: Persistence round-trip reload (19 stations, 24 tracks)
+[PASS] TC11: Input validation (unknown, duplicate, pipe, self-loop, invalid weights/menu)
+[PASS] TC13: Missing input file fails gracefully on startup
+================================================================
+Total: 13 | Passed: 13 | Failed: 0

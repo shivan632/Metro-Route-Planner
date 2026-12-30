@@ -1,0 +1,51 @@
+# Metro Network Data File
+# Format:
+# STATIONS <count>
+# S|<station_name>
+# CONNECTIONS <count>
+# C|<station_a>|<station_b>|<distance_km>|<travel_time_min>
+
+STATIONS 18
+S|Kashmere Gate
+S|Chandni Chowk
+S|New Delhi
+S|Rajiv Chowk
+S|Patel Chowk
+S|Central Secretariat
+S|INA
+S|AIIMS
+S|Hauz Khas
+S|Mandi House
+S|Pragati Maidan
+S|Indraprastha
+S|Yamuna Bank
+S|Janpath
+S|Lajpat Nagar
+S|Kalkaji Mandir
+S|Botanical Garden
+S|Noida Sector 18
+
+CONNECTIONS 23
+C|Kashmere Gate|Yamuna Bank|5.20|9
+C|Kashmere Gate|Mandi House|3.60|7
+C|Kashmere Gate|Chandni Chowk|1.10|2
+C|Chandni Chowk|New Delhi|1.40|3
+C|New Delhi|Rajiv Chowk|1.50|3
+C|Rajiv Chowk|Mandi House|1.90|4
+C|Rajiv Chowk|Patel Chowk|1.30|2
+C|Patel Chowk|Central Secretariat|1.40|3
+C|Central Secretariat|Lajpat Nagar|6.20|10
+C|Central Secretariat|Janpath|0.90|2
+C|Central Secretariat|INA|1.80|4
+C|INA|Lajpat Nagar|2.10|4
+C|INA|AIIMS|1.10|2
+C|AIIMS|Hauz Khas|2.60|5
+C|Hauz Khas|Kalkaji Mandir|4.20|8
+C|Mandi House|Pragati Maidan|1.20|2
+C|Mandi House|Janpath|1.40|3
+C|Pragati Maidan|Indraprastha|1.10|2
+C|Indraprastha|Yamuna Bank|1.80|4
+C|Yamuna Bank|Botanical Garden|6.50|11
+C|Lajpat Nagar|Kalkaji Mandir|3.10|6
+C|Kalkaji Mandir|Botanical Garden|7.80|14
+C|Botanical Garden|Noida Sector 18|2.10|4

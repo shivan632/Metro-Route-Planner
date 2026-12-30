@@ -1,0 +1,9 @@
+# Compiled objects and executables
+build/
+*.o
+*.exe
+metro_planner
+
+# Runtime temporary / backup files
+*.tmp
+*.bak

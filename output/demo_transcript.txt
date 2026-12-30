@@ -1,0 +1,291 @@
+================ 01. Startup & Network Display ================
+Loaded 18 stations and 23 connections from 'c:\Users\shiva\Desktop\Shivan\JIIT\C_Lang\build\shot_network.txt'.
+
+==================================================
+  METRO ROUTE PLANNER (Stations: 18 | Tracks: 23)
+==================================================
+1. Show all stations and connections
+2. Find shortest route by distance (Dijkstra)
+3. Find route with fewest stations (BFS)
+4. Check reachability from a station (DFS)
+5. Add new station
+6. Add new connection
+7. Remove (close) a connection
+8. Save network to file
+9. Save and Exit
+--------------------------------------------------
+Enter choice (1-9): 1
+--- Metro Network (18 stations, 23 connections) ---
+[ 0] Kashmere Gate          -> Yamuna Bank (5.20 km, 9 min) | Mandi House (3.60 km, 7 min) | Chandni Chowk (1.10 km, 2 min)
+[ 1] Chandni Chowk          -> New Delhi (1.40 km, 3 min) | Kashmere Gate (1.10 km, 2 min)
+[ 2] New Delhi              -> Rajiv Chowk (1.50 km, 3 min) | Chandni Chowk (1.40 km, 3 min)
+[ 3] Rajiv Chowk            -> Mandi House (1.90 km, 4 min) | Patel Chowk (1.30 km, 2 min) | New Delhi (1.50 km, 3 min)
+[ 4] Patel Chowk            -> Central Secretariat (1.40 km, 3 min) | Rajiv Chowk (1.30 km, 2 min)
+[ 5] Central Secretariat    -> Lajpat Nagar (6.20 km, 10 min) | Janpath (0.90 km, 2 min) | INA (1.80 km, 4 min) | Patel Chowk (1.40 km, 3 min)
+[ 6] INA                    -> Lajpat Nagar (2.10 km, 4 min) | AIIMS (1.10 km, 2 min) | Central Secretariat (1.80 km, 4 min)
+[ 7] AIIMS                  -> Hauz Khas (2.60 km, 5 min) | INA (1.10 km, 2 min)
+[ 8] Hauz Khas              -> Kalkaji Mandir (4.20 km, 8 min) | AIIMS (2.60 km, 5 min)
+[ 9] Mandi House            -> Pragati Maidan (1.20 km, 2 min) | Janpath (1.40 km, 3 min) | Rajiv Chowk (1.90 km, 4 min) | Kashmere Gate (3.60 km, 7 min)
+[10] Pragati Maidan         -> Indraprastha (1.10 km, 2 min) | Mandi House (1.20 km, 2 min)
+[11] Indraprastha           -> Yamuna Bank (1.80 km, 4 min) | Pragati Maidan (1.10 km, 2 min)
+[12] Yamuna Bank            -> Kashmere Gate (5.20 km, 9 min) | Botanical Garden (6.50 km, 11 min) | Indraprastha (1.80 km, 4 min)
+[13] Janpath                -> Central Secretariat (0.90 km, 2 min) | Mandi House (1.40 km, 3 min)
+[14] Lajpat Nagar           -> Kalkaji Mandir (3.10 km, 6 min) | INA (2.10 km, 4 min) | Central Secretariat (6.20 km, 10 min)
+[15] Kalkaji Mandir         -> Botanical Garden (7.80 km, 14 min) | Hauz Khas (4.20 km, 8 min) | Lajpat Nagar (3.10 km, 6 min)
+[16] Botanical Garden       -> Kalkaji Mandir (7.80 km, 14 min) | Noida Sector 18 (2.10 km, 4 min) | Yamuna Bank (6.50 km, 11 min)
+[17] Noida Sector 18        -> Botanical Garden (2.10 km, 4 min)
+
+
+================ 02. Dijkstra vs BFS Comparison ================
+Loaded 18 stations and 23 connections from 'c:\Users\shiva\Desktop\Shivan\JIIT\C_Lang\build\shot_network.txt'.
+
+==================================================
+  METRO ROUTE PLANNER (Stations: 18 | Tracks: 23)
+==================================================
+1. Show all stations and connections
+2. Find shortest route by distance (Dijkstra)
+3. Find route with fewest stations (BFS)
+4. Check reachability from a station (DFS)
+5. Add new station
+6. Add new connection
+7. Remove (close) a connection
+8. Save network to file
+9. Save and Exit
+--------------------------------------------------
+Enter choice (1-9): 2
+Enter source station     : central secretariat
+Enter destination station: LAJPAT NAGAR
+[Shortest Route by Distance (Dijkstra)]
+Route      : Central Secretariat -> INA -> Lajpat Nagar
+Stops      : 2 connections (3 stations)
+Distance   : 3.90 km
+Travel Time: 8 min
+
+==================================================
+  METRO ROUTE PLANNER (Stations: 18 | Tracks: 23)
+==================================================
+1. Show all stations and connections
+2. Find shortest route by distance (Dijkstra)
+3. Find route with fewest stations (BFS)
+4. Check reachability from a station (DFS)
+5. Add new station
+6. Add new connection
+7. Remove (close) a connection
+8. Save network to file
+9. Save and Exit
+--------------------------------------------------
+Enter choice (1-9): 3
+Enter source station     : Central Secretariat
+Enter destination station: Lajpat Nagar
+[Route with Fewest Stations (BFS)]
+Route      : Central Secretariat -> Lajpat Nagar
+Stops      : 1 connections (2 stations)
+Distance   : 6.20 km
+Travel Time: 10 min
+
+==================================================
+  METRO ROUTE PLANNER (Stations: 18 | Tracks: 23)
+==================================================
+1. Show all stations and connections
+2. Find shortest route by distance (Dijkstra)
+3. Find route with fewest stations (BFS)
+4. Check reachability from a station (DFS)
+5. Add new station
+6. Add new connection
+7. Remove (close) a connection
+8. Save network to file
+9. Save and Exit
+--------------------------------------------------
+Enter choice (1-9): 2
+Enter source station     : Kashmere Gate
+Enter destination station: Hauz Khas
+[Shortest Route by Distance (Dijkstra)]
+Route      : Kashmere Gate -> Mandi House -> Janpath -> Central Secretariat -> INA -> AIIMS -> Hauz Khas
+Stops      : 6 connections (7 stations)
+Distance   : 11.40 km
+Travel Time: 23 min
+
+==================================================
+  METRO ROUTE PLANNER (Stations: 18 | Tracks: 23)
+==================================================
+1. Show all stations and connections
+2. Find shortest route by distance (Dijkstra)
+3. Find route with fewest stations (BFS)
+4. Check reachability from a station (DFS)
+5. Add new station
+6. Add new connection
+7. Remove (close) a connection
+8. Save network to file
+9. Save and Exit
+--------------------------------------------------
+Enter choice (1-9): 9
+Network saved to 'c:\Users\shiva\Desktop\S
+
+================ 03. DFS Reachability & Close Connection ================
+Enter choice (1-9): 4
+Enter starting station   : Kashmere Gate
+[Network Reachability Check (DFS from 'Kashmere Gate')]
+All 18 stations are reachable from 'Kashmere Gate'.
+
+==================================================
+  METRO ROUTE PLANNER (Stations: 18 | Tracks: 23)
+==================================================
+1. Show all stations and connections
+2. Find shortest route by distance (Dijkstra)
+3. Find route with fewest stations (BFS)
+4. Check reachability from a station (DFS)
+5. Add new station
+6. Add new connection
+7. Remove (close) a connection
+8. Save network to file
+9. Save and Exit
+--------------------------------------------------
+Enter choice (1-9): 7
+Enter first station      : Botanical Garden
+Enter second station     : Noida Sector 18
+Connection closed: Botanical Garden <-> Noida Sector 18.
+
+==================================================
+  METRO ROUTE PLANNER (Stations: 18 | Tracks: 22) *
+==================================================
+1. Show all stations and connections
+2. Find shortest route by distance (Dijkstra)
+3. Find route with fewest stations (BFS)
+4. Check reachability from a station (DFS)
+5. Add new station
+6. Add new connection
+7. Remove (close) a connection
+8. Save network to file
+9. Save and Exit
+--------------------------------------------------
+Enter choice (1-9): 4
+Enter starting station   : Kashmere Gate
+[Network Reachability Check (DFS from 'Kashmere Gate')]
+Only 17 of 18 stations are reachable from 'Kashmere Gate'.
+Unreachable stations:
+  - [17] Noida Sector 18
+
+==================================================
+  METRO ROUTE PLANNER (Stations: 18 | Tracks: 22) *
+==================================================
+1. Show all stations and connections
+2. Find shortest route by distance (Dijkstra)
+3. Find route with fewest stations (BFS)
+4. Check reachability from a station (DFS)
+5. Add new station
+6. Add new connection
+7. Remove (close) a connection
+8. Save network to file
+9. Save and Exit
+--------------------------------------------------
+Enter choice (1-9): 2
+Enter source station     : Rajiv Chowk
+Enter destination station: Noida Sector 18
+[Shortest Route by Distance (Dijkstra)]
+No route exists between 'Rajiv Chowk' and 'Noida Sector 18'.
+
+==================================================
+  METRO ROUTE PLANNER (Stations: 18 | Tracks: 22) *
+==================================================
+1. Show all stations and connections
+2. Find shortest route by distance (Dijkstra)
+3. Find route with fewest stations (BFS)
+4. Check reachability from a station (DFS)
+5. Add new station
+6. Add new connection
+7. Remove (close) a connection
+8. Save network to file
+9. Save and Exit
+--------------------------------------------------
+Enter choice (1-9): 9
+Network saved to 'c:\Users\shiva\Desktop\Shivan\JIIT\C_Lang\build\shot_network.txt'.
+
+================ 04. Runtime Add, Save & Memory Audit ================
+Enter choice (1-9): 5
+Enter new station name   : Vaishali
+Added station [18] 'Vaishali'.
+
+==================================================
+  METRO ROUTE PLANNER (Stations: 19 | Tracks: 23) *
+==================================================
+1. Show all stations and connections
+2. Find shortest route by distance (Dijkstra)
+3. Find route with fewest stations (BFS)
+4. Check reachability from a station (DFS)
+5. Add new station
+6. Add new connection
+7. Remove (close) a connection
+8. Save network to file
+9. Save and Exit
+--------------------------------------------------
+Enter choice (1-9): 6
+Enter first station      : Noida Sector 18
+Enter second station     : Vaishali
+Enter distance (km)      : 3.4
+Enter travel time (min)  : 6
+Connection added: Noida Sector 18 <-> Vaishali (3.40 km, 6 min).
+
+==================================================
+  METRO ROUTE PLANNER (Stations: 19 | Tracks: 24) *
+==================================================
+1. Show all stations and connections
+2. Find shortest route by distance (Dijkstra)
+3. Find route with fewest stations (BFS)
+4. Check reachability from a station (DFS)
+5. Add new station
+6. Add new connection
+7. Remove (close) a connection
+8. Save network to file
+9. Save and Exit
+--------------------------------------------------
+Enter choice (1-9): 6
+Enter first station      : Yamuna Bank
+Enter second station     : Vaishali
+Enter distance (km)      : 5.0
+Enter travel time (min)  : 9
+Connection added: Yamuna Bank <-> Vaishali (5.00 km, 9 min).
+
+==================================================
+  METRO ROUTE PLANNER (Stations: 19 | Tracks: 25) *
+==================================================
+1. Show all stations and connections
+2. Find shortest route by distance (Dijkstra)
+3. Find route with fewest stations (BFS)
+4. Check reachability from a station (DFS)
+5. Add new station
+6. Add new connection
+7. Remove (close) a connection
+8. Save network to file
+9. Save and Exit
+--------------------------------------------------
+Enter choice (1-9): 4
+Enter starting station   : Kashmere Gate
+[Network Reachability Check (DFS from 'Kashmere Gate')]
+All 19 stations are reachable from 'Kashmere Gate'.
+
+==================================================
+  METRO ROUTE PLANNER (Stations: 19 | Tracks: 25) *
+==================================================
+1. Show all stations and connections
+2. Find shortest route by distance (Dijkstra)
+3. Find route with fewest stations (BFS)
+4. Check reachability from a station (DFS)
+5. Add new station
+6. Add new connection
+7. Remove (close) a connection
+8. Save network to file
+9. Save and Exit
+--------------------------------------------------
+Enter choice (1-9): 9
+Network saved to 'c:\Users\shiva\Desktop\Shivan\JIIT\C_Lang\build\shot_network.txt'.
+
+--- Memory Leak & Stress Audit (Linker-Wrapped malloc/free) ---
+[PASS] Stack (non-empty destroy)              | allocs=   51 frees=   51 peak=    816 B | leaks=0
+[PASS] Queue (non-empty destroy)              | allocs=  102 frees=  102 peak=    824 B | leaks=0
+[PASS] MinHeap (dynamic resize + destroy)     | allocs=  109 frees=  109 peak=   2072 B | leaks=0
+[PASS] HashTable (80 keys + rehash)           | allocs=  275 frees=  275 peak=   3920 B | leaks=0
+[PASS] 18-station load + algos + save         | allocs=  540 frees=  540 peak=   4176 B | leaks=0
+[PASS] Stress test (120 stations + edges)     | allocs= 1755 frees= 1755 peak=  29252 B | leaks=0
+[PASS] Parse-error partial load cleanup       | allocs= 1769 frees= 1769 peak=  29252 B | leaks=0
+ALL MEMORY AUDITS PASSED WITH ZERO LEAKS.
+
